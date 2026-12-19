@@ -1,10 +1,16 @@
 <div class="min-h-screen grid grid-cols-1 lg:grid-cols-2">
   <div
-    class="hidden lg:block bg-no-repeat bg-cover bg-center"
-    style="
-      background-image: url('https://www.iubenda.com/wp-content/uploads/2023/03/ecommerce-website-builders-1024x576.png');
-    "
-  ></div>
+    class="hidden lg:flex lg:flex-col bg-no-repeat bg-cover bg-center justify-center items-center"
+    style="background-image: url('/Img/Background/AhaConvert_bgEshp.webp')"
+  >
+    <div class="max-w-3xl">
+      <h1 class="text-4xl font-bold text-rose-700">Lorem ipsum dolor sit amet.</h1>
+      <p class="font-medium text-violet-800">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Enim voluptatum, ipsam reiciendis
+        necessitatibus commodi blanditiis deleniti sed eius velit dolorum.
+      </p>
+    </div>
+  </div>
   <div class="min-h-full flex items-center justify-center bg-slate-100">
     <div class="max-w-md w-full p-8">
       <div class="py-2 text-left font-semibold">
@@ -39,8 +45,8 @@
             ></div>
           </label>
           <p class="font-semibold text-violet-800">
-            i accept <span class="text-rose-700">therms of service</span> and
-            <span class="text-rose-700">privacy policy</span>
+            i accept <a class="text-rose-700" href="">therms of service</a> and
+            <a href="" class="text-rose-700">privacy policy</a>
           </p>
         </div>
         <button
@@ -49,7 +55,11 @@
           Sign Up
         </button>
         <hr />
-        <p>Already have account? <a href="">Login now</a></p>
+        <div class="my-4 text-center">
+          <p class="font-semibold text-violet-800">
+            Already have account? <a routerLink="/login" class="text-rose-700">Login now</a>
+          </p>
+        </div>
       </form>
     </div>
   </div>

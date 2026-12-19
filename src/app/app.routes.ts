@@ -1,7 +1,9 @@
 import { Routes } from '@angular/router';
 import { Register } from './components/auth/register/register';
+import { Login } from './components/auth/login/login';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'register', pathMatch: 'full' },
-  { path: 'register', component: Register }
+  { path: 'register', component: Register },
+  { path: 'login', component: Login }
 ];
