@@ -1,0 +1,66 @@
+<div class="min-h-screen grid grid-cols-1 lg:grid-cols-2">
+  <div
+    class="hidden lg:flex lg:flex-col bg-no-repeat bg-cover bg-center justify-center items-center"
+    style="background-image: url('/Img/Background/AhaConvert_bgEshp.webp')"
+  >
+    <div class="max-w-3xl">
+      <h1 class="text-4xl font-bold text-rose-700">Lorem ipsum dolor sit amet.</h1>
+      <p class="font-medium text-violet-800">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Enim voluptatum, ipsam reiciendis
+        necessitatibus commodi blanditiis deleniti sed eius velit dolorum.
+      </p>
+    </div>
+  </div>
+  <div class="min-h-full flex items-center justify-center bg-slate-100">
+    <div class="max-w-md w-full p-8">
+      <div class="py-2 text-left font-semibold">
+        <h1 class="text-2xl font-bold text-red-600">Create an Account</h1>
+        <p class="font-semibold text-violet-800">Hello there let's start your journey with us</p>
+      </div>
+      <div class="bg-rose-200 text-rose-700 p-2 rounded-md">Error Message</div>
+      <form action="" class="py-2">
+        <div class="mb-4">
+          <input
+            class="w-full border border-slate-400 rounded-md p-3 bg-slate-200 focus:border-none focus:outline-none focus:ring-1 focus:shadow-md focus:ring-red-600"
+            type="email"
+            name="email"
+            placeholder="Email or phone number"
+            required
+          />
+        </div>
+        <div class="mb-4">
+          <input
+            class="w-full bg-slate-200 p-3 rounded-md border border-slate-400 focus:border-none focus:outline-none focus:ring-1 focus:shadow-md focus:ring-red-600"
+            type="text"
+            name="password"
+            placeholder="Enter password"
+          />
+        </div>
+        <div class="flex justify-between items-center mb-4">
+          <label class="inline-flex items-center cursor-pointer select-none">
+            <input type="checkbox" class="peer sr-only" checked />
+
+            <div
+              class="relative w-14 h-7 rounded-full bg-rose-700 transition-colors duration-200 peer-focus-visible:ring-2 peer-focus-visible:ring-red-400 peer-focus-visible:ring-offset-2 after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:h-6 after:w-6 after:rounded-full after:bg-white after:shadow-sm after:transition-transform after:duration-200 peer-checked:after:translate-x-7"
+            ></div>
+          </label>
+          <p class="font-semibold text-violet-800">
+            i accept <a class="text-rose-700" href="">therms of service</a> and
+            <a href="" class="text-rose-700">privacy policy</a>
+          </p>
+        </div>
+        <button
+          class="w-full bg-rose-700 mb-4 text-white py-2 rounded-full font-semibold hover:bg-rose-600 transition-transform duration-500 ease-out hover:scale-105 hover:-translate-y-0.1"
+        >
+          Sign Up
+        </button>
+        <hr />
+        <div class="my-4 text-center">
+          <p class="font-semibold text-violet-800">
+            Already have account? <a routerLink="/login" class="text-rose-700">Login now</a>
+          </p>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
